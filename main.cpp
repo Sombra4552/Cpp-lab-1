@@ -207,11 +207,13 @@ int* add(int arr[], int size, int x, int pos) {
     return result;
 }
 
-void reverse(int arr[], int size) {
-    for (int i = 0; i < size / 2; i++) {
+int globalSize = 0;
+
+void reverse(int arr[]) {
+    for (int i = 0; i < globalSize / 2; i++) {
         int temp = arr[i];
-        arr[i] = arr[size - 1 - i];
-        arr[size - 1 - i] = temp;
+        arr[i] = arr[globalSize - 1 - i];
+        arr[globalSize - 1 - i] = temp;
     }
 }
 
@@ -556,7 +558,8 @@ int main() {
             int arr[100];
             int size = inputArray(arr, 100);
             if (size != -1) {
-                reverse(arr, size);
+                globalSize = size;
+                reverse(arr);
                 std::cout << "Перевернутый массив: ";
                 printArray(arr, size);
             }
