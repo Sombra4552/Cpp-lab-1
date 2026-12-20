@@ -15,9 +15,9 @@
 
 ### Тестирование
 
-Входные данные: 4568. Выходные данные: 14.<img width="1048" height="135" alt="изображение" src="https://github.com/user-attachments/assets/f4ddaa2d-248e-447e-b883-1f034af74700" />
+<img width="1048" height="135" alt="изображение" src="https://github.com/user-attachments/assets/f4ddaa2d-248e-447e-b883-1f034af74700" />
 
-Входные данные: -123. Выходные данные: 5. <img width="1050" height="154" alt="изображение" src="https://github.com/user-attachments/assets/8290a377-5a34-4b68-ad6f-a6ce3722dbc1" />
+<img width="1050" height="154" alt="изображение" src="https://github.com/user-attachments/assets/8290a377-5a34-4b68-ad6f-a6ce3722dbc1" />
 
 
 ## Задача 2
@@ -33,11 +33,11 @@
 
 ### Тестирование
 
-Входные данные: 3. Выходные данные: true.2<img width="651" height="136" alt="изображение" src="https://github.com/user-attachments/assets/351688bf-4ce2-4f42-963f-c324daf7dde4" />
+<img width="651" height="136" alt="изображение" src="https://github.com/user-attachments/assets/351688bf-4ce2-4f42-963f-c324daf7dde4" />
 
-Входные данные: -5. Выходные данные: false. <img width="418" height="104" alt="изображение" src="https://github.com/user-attachments/assets/6ca7e273-a6a4-430d-9848-421b10de5a11" />
+<img width="418" height="104" alt="изображение" src="https://github.com/user-attachments/assets/6ca7e273-a6a4-430d-9848-421b10de5a11" />
 
-Входные данные: 0. Выходные данные: false. <img width="463" height="86" alt="изображение" src="https://github.com/user-attachments/assets/60e1630d-5a81-49b0-81fd-37c5b4439cd2" />
+<img width="463" height="86" alt="изображение" src="https://github.com/user-attachments/assets/60e1630d-5a81-49b0-81fd-37c5b4439cd2" />
 
 
 ## Задача 3
@@ -53,8 +53,10 @@
 
 ### Тестирование
 
-Входные данные: 'D'. Выходные данные: true.
-Входные данные: 'q'. Выходные данные: false.
+<img width="484" height="109" alt="изображение" src="https://github.com/user-attachments/assets/3f16699b-237c-4f02-9967-3a447b0d9e63" />
+
+<img width="398" height="89" alt="изображение" src="https://github.com/user-attachments/assets/c5fbaa77-d086-4654-befd-433a684da8a3" />
+
 
 ## Задача 4
 
@@ -69,8 +71,10 @@
 
 ### Тестирование
 
-Входные данные: a=3, b=6. Выходные данные: true.
-Входные данные: a=2, b=15. Выходные данные: false.
+<img width="465" height="93" alt="изображение" src="https://github.com/user-attachments/assets/2c7a25d9-0f13-4c40-af2a-89b83e737ca8" />
+
+<img width="509" height="85" alt="изображение" src="https://github.com/user-attachments/assets/93e8c3db-dc9a-4acc-a2c1-96eb2ecb7a37" />
+
 
 ## Задача 5
 
@@ -85,7 +89,8 @@
 
 ### Тестирование
 
-Входные данные: 5, 11, 123, 14, 1. Выходные данные: 4.
+<img width="620" height="105" alt="изображение" src="https://github.com/user-attachments/assets/88163ce4-620d-4f73-b76a-01fc6ffbe425" />
+
 
 # Задание 2
 
