@@ -91,7 +91,6 @@
 
 <img width="620" height="105" alt="изображение" src="https://github.com/user-attachments/assets/88163ce4-620d-4f73-b76a-01fc6ffbe425" />
 
-
 # Задание 2
 
 ## Задача 1
@@ -107,8 +106,10 @@
 
 ### Тестирование
 
-Входные данные: x=5, y=0. Выходные данные: 0.
-Входные данные: x=8, y=2. Выходные данные: 4.
+<img width="420" height="102" alt="изображение" src="https://github.com/user-attachments/assets/d0cc91fa-6e51-4ca4-b61c-489f95a39641" />
+
+<img width="426" height="100" alt="изображение" src="https://github.com/user-attachments/assets/23cfc4db-a842-40a2-9888-f5d4bb0eccd9" />
+
 
 ## Задача 2
 
@@ -123,10 +124,13 @@
 
 ### Тестирование
 
-Входные данные: x=5, y=7. Выходные данные: "5 < 7".
-Входные данные: x=8, y=-1. Выходные данные: "8 > -1".
-Входные данные: x=4, y=4. Выходные данные: "4 == 4".
+<img width="404" height="97" alt="изображение" src="https://github.com/user-attachments/assets/bb3a5b6e-a049-401f-986c-1873d7ba978d" />
 
+<img width="498" height="100" alt="изображение" src="https://github.com/user-attachments/assets/ebef0f87-6268-4f43-b979-55b9d5fc303b" />
+
+<img width="436" height="105" alt="изображение" src="https://github.com/user-attachments/assets/a1badd96-8a2b-4e32-80c8-9d1519f2b90a" />
+
+8
 ## Задача 3
 
 ### Текст задачи
@@ -140,8 +144,10 @@
 
 ### Тестирование
 
-Входные данные: x=5, y=7, z=2. Выходные данные: true.
-Входные данные: x=8, y=-1, z=4. Выходные данные: false.
+<img width="465" height="89" alt="изображение" src="https://github.com/user-attachments/assets/acabed30-d747-4ed3-afff-6329c4f30ccf" />
+
+<img width="500" height="107" alt="изображение" src="https://github.com/user-attachments/assets/6f3a2b05-3aac-44ae-b839-1ca54d34142d" />
+
 
 ## Задача 4
 
@@ -156,9 +162,12 @@
 
 ### Тестирование
 
-Входные данные: x=5. Выходные данные: "5 лет".
-Входные данные: x=31. Выходные данные: "31 год".
-Входные данные: x=44. Выходные данные: "44 года".
+<img width="398" height="99" alt="изображение" src="https://github.com/user-attachments/assets/3d750279-d8a3-48dc-9f65-21d7ec44d58c" />
+
+<img width="400" height="81" alt="изображение" src="https://github.com/user-attachments/assets/56eb5c2f-6923-4d12-be3a-907021e53ab3" />
+
+<img width="430" height="97" alt="изображение" src="https://github.com/user-attachments/assets/3f9764a2-440d-4b3b-9038-86e810fc9cf1" />
+
 
 ## Задача 5
 
@@ -173,8 +182,10 @@
 
 ### Тестирование
 
-Входные данные: x=4. Выходные данные: четверг, пятница, суббота, воскресенье.
-Входные данные: x=18. Выходные данные: это не день недели.
+<img width="660" height="205" alt="изображение" src="https://github.com/user-attachments/assets/b9068a43-048d-46a4-a739-f8b7847c9cea" />
+
+<img width="708" height="95" alt="изображение" src="https://github.com/user-attachments/assets/e09201f5-8316-4685-9a63-467b77db96bb" />
+
 
 # Задание 3
 
