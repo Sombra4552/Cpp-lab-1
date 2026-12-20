@@ -109,6 +109,7 @@ std::string reverseListNums(int x) {
 }
 
 int myPow(int x, int y) {
+    if (y < 0) return 0; // Защита от отрицательной степени
     int result = 1;
     for (int i = 0; i < y; i++) {
         result = result * x;
@@ -131,6 +132,7 @@ bool equalNum(long x) {
 }
 
 void leftTriangle(int x) {
+    if (x <= 0) return;
     for (int i = 1; i <= x; i++) {
         for (int j = 1; j <= i; j++) {
             std::cout << "*";
@@ -207,13 +209,12 @@ int* add(int arr[], int size, int x, int pos) {
     return result;
 }
 
-int globalSize = 0;
-
-void reverse(int arr[]) {
-    for (int i = 0; i < globalSize / 2; i++) {
+// ИСПРАВЛЕНО: убрана глобальная переменная, размер передается как параметр
+void reverse(int arr[], int size) {
+    for (int i = 0; i < size / 2; i++) {
         int temp = arr[i];
-        arr[i] = arr[globalSize - 1 - i];
-        arr[globalSize - 1 - i] = temp;
+        arr[i] = arr[size - 1 - i];
+        arr[size - 1 - i] = temp;
     }
 }
 
@@ -465,7 +466,12 @@ int main() {
             int x;
             std::cout << "Введите x: ";
             if (std::cin >> x) {
-                std::cout << "Результат: " << reverseListNums(x) << "\n";
+                if (x < 0) {
+                    std::cout << "Число должно быть неотрицательным!\n";
+                }
+                else {
+                    std::cout << "Результат: " << reverseListNums(x) << "\n";
+                }
             }
             else {
                 std::cout << "Некорректный ввод!\n";
@@ -478,7 +484,12 @@ int main() {
             int x, y;
             std::cout << "Введите основание x и степень y: ";
             if (std::cin >> x >> y) {
-                std::cout << "Результат: " << myPow(x, y) << "\n";
+                if (y < 0) {
+                    std::cout << "Степень должна быть неотрицательной!\n";
+                }
+                else {
+                    std::cout << "Результат: " << myPow(x, y) << "\n";
+                }
             }
             else {
                 std::cout << "Некорректный ввод!\n";
@@ -504,7 +515,12 @@ int main() {
             int x;
             std::cout << "Введите высоту треугольника: ";
             if (std::cin >> x) {
-                leftTriangle(x);
+                if (x <= 0) {
+                    std::cout << "Высота должна быть положительной!\n";
+                }
+                else {
+                    leftTriangle(x);
+                }
             }
             else {
                 std::cout << "Некорректный ввод!\n";
@@ -558,8 +574,8 @@ int main() {
             int arr[100];
             int size = inputArray(arr, 100);
             if (size != -1) {
-                globalSize = size;
-                reverse(arr);
+                // ИСПРАВЛЕНО: передаем размер как параметр
+                reverse(arr, size);
                 std::cout << "Перевернутый массив: ";
                 printArray(arr, size);
             }
