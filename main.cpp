@@ -109,7 +109,7 @@ std::string reverseListNums(int x) {
 }
 
 int myPow(int x, int y) {
-    if (y < 0) return 0; // Защита от отрицательной степени
+    if (y < 0) return 0;
     int result = 1;
     for (int i = 0; i < y; i++) {
         result = result * x;
@@ -209,7 +209,6 @@ int* add(int arr[], int size, int x, int pos) {
     return result;
 }
 
-// ИСПРАВЛЕНО: убрана глобальная переменная, размер передается как параметр
 void reverse(int arr[], int size) {
     for (int i = 0; i < size / 2; i++) {
         int temp = arr[i];
@@ -574,7 +573,6 @@ int main() {
             int arr[100];
             int size = inputArray(arr, 100);
             if (size != -1) {
-                // ИСПРАВЛЕНО: передаем размер как параметр
                 reverse(arr, size);
                 std::cout << "Перевернутый массив: ";
                 printArray(arr, size);
